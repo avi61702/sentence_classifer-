@@ -1,0 +1,27 @@
+# Core NLP and ML libraries (compatible with Python 3.13)
+nltk>=3.8
+requests>=2.31.0
+
+# Web framework and API
+flask>=2.3.0
+flask-cors>=4.0.0
+
+# Voice recognition
+SpeechRecognition>=3.10.0
+
+# For development and testing
+pytest>=7.4.0
+
+Flask==3.0.3
+Flask-Cors==4.0.0
+SpeechRecognition==3.10.4
+spacy==3.7.2
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+requests>=2.31.0
+setuptools>=68.0.0
+wheel>=0.42.0
+
+
+pydub>=0.25.1
